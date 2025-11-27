@@ -3,8 +3,6 @@ from msrest.authentication import ApiKeyCredentials
 import os
 
 """
-#Question: Section A, Question D (For test image custom model classification)
-
 Start Run 
 1.Right click test_classifier.py click "Open Integreated Terminal"
 2.Enter text: python test_classifier.py
